@@ -1,0 +1,4 @@
+venv/
+YT_SEO_analysis.egg-info/
+.env
+logs/

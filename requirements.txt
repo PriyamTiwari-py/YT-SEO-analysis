@@ -1,0 +1,13 @@
+langchain
+langchain-text-splitters
+langchain-community
+langgraph
+langchain-groq
+langsmith
+python-dotenv
+faiss-cpu
+streamlit
+fastapi
+langgraph-cli[inmem]
+ipykernel
+openai
