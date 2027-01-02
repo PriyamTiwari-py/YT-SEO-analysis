@@ -52,7 +52,7 @@ pipeline {
                 script {
                     withCredentials([
                         usernamePassword(
-                            credentialsId: 'github-token',
+                            credentialsId: 'git',
                             usernameVariable: 'GIT_USER',
                             passwordVariable: 'GIT_PASS'
                         )
